@@ -1,0 +1,16 @@
+# Core dependencies
+QualtricsAPI==0.5.3
+requests==2.32.3
+pandas==2.2.3
+numpy==1.26.4
+beautifulsoup4==4.12.3
+tqdm==4.66.5
+python-dotenv==1.0.1
+
+# Database stack
+SQLAlchemy==2.0.36          # or ≥1.4.48 if you prefer the 1.x series
+oracledb==2.3.0             # pure-Python thin driver (no Instant Client needed)
+
+# Optional dev helpers
+pyyaml>=6.0
+tabulate>=0.9.0
